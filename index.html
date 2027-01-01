@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cambridge International School</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #263449;
+}
+
+header {
+    background: #102b50;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+nav {
+    background: #00a6a6;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: cream;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+    background: #dceeff;
+}
+
+.hero h2 {
+    font-size: 32px;
+}
+
+.btn {
+    display: inline-block;
+    background: #102b50;
+    color: cream;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+section {
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 25px;
+    background: cream;
+    border-radius: 10px;
+}
+
+footer {
+    background: #102b50;
+    color: cream;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input, textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 100px;
+}
+
+button {
+    background: #102b50;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #00a6a6;
+}
+#contact {
+    background: #f4f7fb;
+    padding: 30px;
+    border-radius: 12px;
+    margin-top: 30px;
+}
+
+#contact h2 {
+    color: #102b50;
+    text-align: center;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid #00a6a6;
+    border-color: #00a6a6;
+}
+
+button {
+    font-weight: bold;
+    transition: 0.3s;
+}@media (max-width: 600px) {
+    nav {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .school-image {
+        width: 100%;
+        height: auto;
+    }
+
+    form {
+        width: 100%;
+    }
+}</style>
+</head>
+
+<body>
+
+<header>
+    <h1>CAMBRIDGE INTERNTIONAL SCHOOL</h1>
+    <p>Learning Today, Leading Tomorrow</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#programs">Programs</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+    <img src="./school.jpg" width="90%"
+     alt="Students at school"
+     class="school-image">
+    <h2>Welcome to Cambridge International School</h2>
+    <p>Building knowledge, character and confidence.</p>
+    <a class="btn" href="#about">Discover Our School</a>
+</div>
+
+<section id="about">
+    <h2>About Our School</h2>
+    <p>
+        Cambridge International School is a sample school learning is
+        created to demonstrate moral and Godly character.
+        We believe in quality education and creativity.
+    </p>
+</section>
+
+<section id="programs">
+    <h2>Our Programs</h2>
+    <ul>
+        <li>Science and Technology</li>
+        <li>Arts and Humanities</li>
+        <li>Robotics</li>
+        <li>Artifical Intelligence etc.</li>  
+    </ul>
+</section>
+
+
+<section id="contact">
+    <h2>Contact Our School</h2>
+
+    <form action="https://formsubmit.co/cambridgeschooldm@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New School Website Enquiry">
+        
+        <label>Your Name</label>
+        <input type="text" name="name" placeholder="Enter your name" required>
+
+        <label>Your Email</label>
+        <input type="email" name="email" placeholder="Enter your email" required>
+        
+        <label>Your Message</label>
+        <textarea name="message" placeholder="Write your message" required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Cambridge</p>
+    <p>Sample education</p>
+</footer>
+
+</body>
+</html>
