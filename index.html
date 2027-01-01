@@ -203,6 +203,48 @@ button {
     object-fit: contain;
     display: block;
     margin: 0 auto 15px;
+}.hero {
+    background: #102b50;
+    text-align: center;
+    padding-bottom: 40px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.hero .school-image {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+}
+
+.hero-content {
+    padding: 25px 15px;
+    color: white;
+}
+
+.hero-content h2 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.hero .btn {
+    display: inline-block;
+    background: #e5b83b;
+    color: #102b50;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero .btn:hover {
+    background: white;
 }</style>
 </head>
 
@@ -230,12 +272,19 @@ button {
 </nav>
 
 <div class="hero" id="home">
-    <img src="./school.jpg" width="90%"
-     alt="Students at school"
-     class="school-image">
-    <h2>Welcome to Cambridge International School</h2>
-    <p>Building knowledge, character and confidence.</p>
-    <a class="btn" href="#about">Discover Our School</a>
+
+    <img src="./school.jpg"
+         alt="Students at Cambridge International School"
+         class="school-image">
+
+    <div class="hero-content">
+        <h2>WELCOME TO CAMBRIDGE INTERNATIONAL SCHOOL</h2>
+
+        <p>Building Knowledge, Character and Confidence.</p>
+
+        <a class="btn" href="#about">DISCOVER OUR SCHOOL</a>
+    </div>
+
 </div>
 
 <section id="about">
